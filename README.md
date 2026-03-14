@@ -24,7 +24,9 @@
 ![Solidity](https://img.shields.io/badge/SOLIDITY-0.8.20-FFD700?style=flat-square&labelColor=100D23&logo=solidity&logoColor=FFD700)
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-5.0-00FF9C?style=flat-square&labelColor=100D23&logo=typescript&logoColor=00FF9C)
 ![OpenZeppelin](https://img.shields.io/badge/OPENZEPPELIN-UUPS-c592ff?style=flat-square&labelColor=100D23&logo=openzeppelin&logoColor=c592ff)
-![License](https://img.shields.io/badge/LICENSE-MIT-ff4081?style=flat-square&labelColor=100D23)
+![License](https://img.shields.io/badge/LICENSE-SPACE_CHILD-ff4081?style=flat-square&labelColor=100D23)
+
+> **License:** [Space Child License v1.0](https://legal.spacechild.love) — Free for peaceful use. v1.x was MIT.
 
 ---
 
